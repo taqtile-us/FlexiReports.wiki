@@ -9,8 +9,8 @@
 
 One of the possible ways to connect **FlexiReports** to your App can be illustrated by the following scheme:
 
-![Screenshot 2023-08-07 at 15 20 24](https://github.com/taqtile-us/FlexiReports/assets/131950264/908f0d5e-8f20-4e86-a861-d96143962513)
+![Screenshot 2023-08-07 at 16 16 40](https://github.com/taqtile-us/FlexiReports/assets/131950264/e5bbb1b7-6d44-4382-9e88-d4e32d282602)
 
-In this example, the User of Manifest App sends a get Report request to the Web Server that redirects that request to the Manifest Business Logic Server. This Server gets the needed Data and Template from the Database and sends it to **FlexiReports**.
+In this example, the User the App sends a get Report request to the Web Server that redirects that request to the Business Logic Server. This Server gets the needed Data and Template from the Database and sends it to **FlexiReports**.
 
 After that **FlexiReports** generates the requested Report, that is transferred to the initial User.
