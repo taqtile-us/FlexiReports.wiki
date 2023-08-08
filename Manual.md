@@ -11,7 +11,7 @@ You have no need to waste your precious time explaining your Report Ideas to pro
 * explaining and re-explaining your Ideas to multiple people;
 * waiting for your Report's turn to be created.
 
-**FlexiReports** is a highly customizable tool for creating **whatever Reports you need** exactly **whenever you need** them.
+**FlexiReports** is a tool for creating **whatever Reports you need** exactly **whenever you need** them.
 
 # How to use FlexiReports
 
