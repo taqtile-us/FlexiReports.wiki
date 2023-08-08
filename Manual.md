@@ -1,15 +1,15 @@
-# What is FlexiReports?
+# What is FlexiReports
 
-![Manifest Reports-Page-5 drawio (4)](https://github.com/taqtile-us/FlexiReports/assets/131950264/97f905a7-02ef-4ab1-a491-934e77926fb5)
+![Manifest Reports-Page-5 drawio (6)](https://github.com/taqtile-us/FlexiReports/assets/131950264/95d424d9-3060-4013-b256-4ebe5ccb13d8)
 
-You have no need to waste your precious time explaining your Report Ideas to programmers and waiting for them to complete the task. 
+Are you tired of wasting your precious time explaining your Report Ideas to programmers and waiting for them to complete the task? 
 
-**Create Reports on your own with FlexiReports!**
+Look no further! With **FlexiReports**, you can take control of creating Reports on your own terms.
 
-**No more:**
-* need to approve your create-a-Report requests;
-* explaining and re-explaining your Ideas to multiple people;
-* waiting for your Report turn to be created.
+**Say goodbye to the hassle of:**
+*  Needing to seek approval for your Report creation requests.
+*  Repeatedly explaining your Ideas to multiple individuals.
+*  Waiting for your Report's turn to be created.
 
 **FlexiReports** is a tool for creating **whatever Reports you need** exactly **whenever you need** them.
 
@@ -19,12 +19,12 @@ You have no need to waste your precious time explaining your Report Ideas to pro
 
 # How to connect FlexiReports to your App
 
-**FlexiReports** is a reusable component that can be connected to a variety of different Apps.
+**FlexiReports** is a reusable component that can be plugged into a variety of applications.
 
-One of the possible ways to connect **FlexiReports** to your App can be illustrated by the following scheme:
+One possible scenario for connecting **FlexiReports** to an application is illustrated by the following diagram:
 
-![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/5d1698bc-1189-48ca-b87d-60a6c8793bfa)
+![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/6fcc9fac-c1e3-41ce-ba85-0a7c39ee5151)
 
-In this example, the  App User sends a get Report request to the Web Server that redirects that request to the Business Logic Server. This Server gets the needed Data and Template from the Database and sends it to **FlexiReports**.
+In this example, the App User simply sends a 'Report request' to the Web Server, which redirects it to the Business Logic Server. The latter retrieves the necessary data and template from the Database and seamlessly transfers it to our innovative **FlexiReports** tool.
 
-After that **FlexiReports** generates the requested Report, that is transferred to the User.
+**FlexiReports**, in its turn, swiftly generates the requested Report, ensuring accuracy and efficiency. Finally, the completed Report is transferred back to the App User, providing them with the valuable insights they need. With our software, working effectively with spreadsheets to obtain comprehensive Reports has never been easier.
