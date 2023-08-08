@@ -15,7 +15,7 @@ Look no further! With **FlexiReports**, you can take control of creating Reports
 
 # How to use FlexiReports
 
-![Manifest Reports-Page-2 drawio (3)](https://github.com/taqtile-us/FlexiReports/assets/131950264/90be9755-2086-4b0c-a079-138e86623645)
+![Manifest Reports-Page-2 drawio (4)](https://github.com/taqtile-us/FlexiReports/assets/131950264/f6eae2d5-de56-448c-b419-c9508863d6fe)
 
 # How to connect FlexiReports to your App
 
