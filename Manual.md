@@ -1,3 +1,18 @@
+# What is FlexiReports?
+
+![Manifest Reports-Page-5 drawio (2)](https://github.com/taqtile-us/FlexiReports/assets/131950264/38feaad3-38ff-4135-aa26-dd1c37514aa8)
+
+You have no need to waste your precious time explaining your Report Ideas to programmers and waiting for them to complete your task. 
+
+**Manage creating Reports on your own with FlexiReports!**
+
+**No more:**
+* need to approve your create-a-Report requests;
+* explaining and re-explaining your Ideas to multiple people;
+* waiting for your Report's turn to be created.
+
+**FlexiReports** is a highly customizable tool for creating **whatever Reports you need** exactly **whenever you need** them.
+
 # How to use FlexiReports
 
 
