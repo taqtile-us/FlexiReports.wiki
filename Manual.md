@@ -15,7 +15,7 @@ Look no further! With **FlexiReports**, you can take control of creating Reports
 
 # How to use FlexiReports
 
-![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/fc4512f6-7b85-4f9f-9290-40a3ef05ef07)
+![imgonline-com-ua-Resize-N26LWdv11kDuiy](https://github.com/taqtile-us/FlexiReports/assets/131950264/31cc572e-9153-49d1-9933-0db2cb14c6b4)
 
 
 ![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/d5e2f9b1-aff6-4259-96b5-c143089cfa95)
