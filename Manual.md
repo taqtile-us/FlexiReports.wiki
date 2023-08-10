@@ -23,7 +23,7 @@ Look no further! With **FlexiReports**, you can take control of creating Reports
 
 One possible scenario for connecting **FlexiReports** to an application is illustrated by the following diagram:
 
-![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/6fcc9fac-c1e3-41ce-ba85-0a7c39ee5151)
+![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/bf864551-76e0-47b3-b035-69371437b2c5)
 
 In this example, the App User simply sends a 'Report request' to the Web Server, which redirects it to the Business Logic Server. The latter retrieves the necessary data and template from the Database and seamlessly transfers it to our innovative **FlexiReports** tool.
 
