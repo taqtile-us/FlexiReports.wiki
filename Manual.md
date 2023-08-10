@@ -1,6 +1,6 @@
 # What is FlexiReports
 
-![Manifest Reports-Page-5 drawio (8)](https://github.com/taqtile-us/FlexiReports/assets/131950264/ed43b82d-c486-4fb3-ad21-592262ef1f3b)
+![Manifest Reports-Page-5 drawio (9)](https://github.com/taqtile-us/FlexiReports/assets/131950264/451b2c77-c56f-41e0-8ac4-79d0ffefb8a4)
 
 Are you tired of wasting your precious time explaining your Report Ideas to programmers and waiting for them to complete the task? 
 
@@ -15,7 +15,7 @@ Look no further! With **FlexiReports**, you can take control of creating Reports
 
 # How to use FlexiReports
 
-![Manifest Reports-Page-2 drawio (4)](https://github.com/taqtile-us/FlexiReports/assets/131950264/f6eae2d5-de56-448c-b419-c9508863d6fe)
+![image](https://github.com/taqtile-us/FlexiReports/assets/131950264/81569b7f-30d3-4894-87ea-bed81837c728)
 
 # How to connect FlexiReports to your App
 
